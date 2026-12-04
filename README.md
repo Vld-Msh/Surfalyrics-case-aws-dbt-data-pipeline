@@ -1,6 +1,6 @@
-# Remarcable Data Engineering Assignment
+# AWS & dbt Data Pipeline — Engineering Case Study
 
-A production-representative data pipeline covering medallion data modeling, AWS Lakehouse infrastructure, data quality, and SaaS analytics - built for the Remarcable data engineering take-home.
+A production-representative data engineering case study covering medallion data modeling, AWS Lakehouse infrastructure, data quality, and SaaS analytics. Built with dbt, Terraform, S3, AWS Glue, Redshift Serverless, and Athena.
 
 ---
 
@@ -37,7 +37,7 @@ this one.
 ## Project Structure
 
 ```
-remarcable_project/
+Surfalyrics-case-aws-dbt-data-pipeline/
 ├── README.md                    # overview, scope, how to run
 ├── ASSUMPTIONS.md               # every non-obvious decision, by part
 ├── dbt_project.yml              # dbt configuration
